@@ -11,6 +11,7 @@ namespace AzureCICDWebApp.Controllers
         public ActionResult Index()
         {
             ViewBag.Title = "Home Page";
+            // first branch changes
 
             return View();
         }
