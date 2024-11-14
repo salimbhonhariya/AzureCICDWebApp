@@ -11,8 +11,6 @@ namespace AzureCICDWebApp.Controllers
         public ActionResult Index()
         {
             ViewBag.Title = "Home Page";
-            //test to change
-            //seconf change 
 
             return View();
         }
