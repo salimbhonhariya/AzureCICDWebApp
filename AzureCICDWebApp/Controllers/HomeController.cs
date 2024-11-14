@@ -12,7 +12,7 @@ namespace AzureCICDWebApp.Controllers
         {
             ViewBag.Title = "Home Page";
             //test to change
-            //seconf change
+            //seconf change 
 
             return View();
         }
