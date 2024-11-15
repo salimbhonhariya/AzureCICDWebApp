@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureCICDWebApp", "AzureCIC
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildYMLForAzureCICDWebAppProject", "BuildYMLForAzureCICDWebAppProject\BuildYMLForAzureCICDWebAppProject.csproj", "{745901DC-01B7-412C-8FA6-D97AEE3A5281}"
 EndProject
+Project("{151D2E53-A2C4-4D7D-83FE-D05416EBD58E}") = "AzureResourceGroup.Armtemplate", "AzureResourceGroup.Armtemplate\AzureResourceGroup.Armtemplate.deployproj", "{612127C9-5477-4EAC-8E2F-1717B64C7E13}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{745901DC-01B7-412C-8FA6-D97AEE3A5281}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{745901DC-01B7-412C-8FA6-D97AEE3A5281}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{745901DC-01B7-412C-8FA6-D97AEE3A5281}.Release|Any CPU.Build.0 = Release|Any CPU
+		{612127C9-5477-4EAC-8E2F-1717B64C7E13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{612127C9-5477-4EAC-8E2F-1717B64C7E13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{612127C9-5477-4EAC-8E2F-1717B64C7E13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{612127C9-5477-4EAC-8E2F-1717B64C7E13}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
