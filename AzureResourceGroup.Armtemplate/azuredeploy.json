@@ -22,6 +22,7 @@
         "P2",
         "P3",
         "P4"
+
       ],
       "metadata": {
         "description": "Describes plan's pricing tier and capacity. Check details at https://azure.microsoft.com/en-us/pricing/details/app-service/"
