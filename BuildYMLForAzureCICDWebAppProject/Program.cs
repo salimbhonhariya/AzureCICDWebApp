@@ -45,24 +45,13 @@ var githubPipeline = new GithubPipeline
                           Name = "Check out"
                       },
 
-                      //new SetupDotNetTaskV1
-                      //{
-                      //    Name = "Setup .Net",
-
-                      //    TargetDotNetVersion = new TargetDotNetVersion
-                      //    {
-                      //        DotNetVersion = "6.0.100-rc.1.21463.6",
-                      //        IncludePrerelease = true
-                      //    }
-                      //},
-
-                        new SetupDotNetTaskV1
+                      new SetupDotNetTaskV1
                       {
                           Name = "Setup .Net",
 
                           TargetDotNetVersion = new TargetDotNetVersion
                           {
-                              DotNetVersion = "4.7.2",
+                              DotNetVersion = "8.0.0",
                               IncludePrerelease = true
                           }
                       },
