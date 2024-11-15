@@ -2,10 +2,10 @@ name: Github
 on:
   push:
     branches:
-    - First-Branch
+    - master
   pull_request:
     branches:
-    - First-Branch
+    - master
 jobs:
   build:
     runs-on: windows-2019
