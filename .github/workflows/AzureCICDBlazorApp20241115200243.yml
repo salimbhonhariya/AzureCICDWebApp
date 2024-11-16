@@ -1,10 +1,10 @@
-name: Build and deploy .NET Core application to Web App AzureCICDWebApp20241114230258
+name: Build and deploy .NET Core application to Web App AzureCICDBlazorApp20241115200243
 on:
   push:
     branches:
     - First-Branch
 env:
-  AZURE_WEBAPP_NAME: AzureCICDWebApp20241114230258
+  AZURE_WEBAPP_NAME: AzureCICDBlazorApp20241115200243
   AZURE_WEBAPP_PACKAGE_PATH: AzureCICDBlazorApp\published
   CONFIGURATION: Release
   DOTNET_CORE_VERSION: 8.0.x
@@ -43,7 +43,7 @@ jobs:
     - name: Azure Login
       uses: azure/login@v2
       with:
-        creds: ${{ secrets.AzureCICDWebApp20241114230258_SPN }}
+        creds: ${{ secrets.AzureCICDBlazorApp20241115200243_SPN }}
     - name: Deploy to Azure WebApp
       uses: azure/webapps-deploy@v2
       with:
